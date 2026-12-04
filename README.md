@@ -10,6 +10,9 @@ Cultura Digital — Universitat Oberta de Catalunya (UOC)
 **Fecha:** Diciembre de 2026  
 **Repositorio:** `PEC3_Manovich_Reloaded`  
 
+![Ilustración de un escritorio gaming de PC con un editor de mundos en 3D y un mapa con vista callejera](./img/portada-hibridacion.png)  
+*Figura 1. Representación visual de la hibridación de entornos 3D, cartografía y fotografía en el software (imagen generada mediante IA).*
+
 ---
 
 ## Índice
