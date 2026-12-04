@@ -1,6 +1,28 @@
 # PEC3_Manovich_Reloaded
 
 
+**PEC3: El software toma el mando (Manovich Reloaded)**  
+Cultura Digital — Universitat Oberta de Catalunya (UOC)
+
+# Del juego cerrado al espacio híbrido: Fortnite (UEFN) y GeoGuessr desde la mirada de Manovich
+
+**Autor:** Andy Cruz Siscart
+**Fecha:** Diciembre de 2026  
+**Repositorio:** `PEC3_Manovich_Reloaded`  
+
+---
+
+## Índice
+
+1. [Introducción: mirar el software con las gafas de Manovich](#introducción-mirar-el-software-con-las-gafas-de-manovich)
+2. [Caso 1: Unreal Editor for Fortnite (UEFN) y Fortnite como metamedio híbrido](#caso-1-unreal-editor-for-fortnite-uefn-y-fortnite-como-metamedio-híbrido)
+3. [Caso 2: GeoGuessr, cartografía fotográfica convertida en juego](#caso-2-geoguessr-cartografía-fotográfica-convertida-en-juego)
+4. [Reflexión final y comparativa](#reflexión-final-y-comparativa)
+5. [Referencias, recursos gráficos y uso de IA](#referencias-recursos-gráficos-y-uso-de-ia)
+6. [Licencia y uso del contenido](#licencia-y-uso-del-contenido)
+
+---
+
 
 
 
