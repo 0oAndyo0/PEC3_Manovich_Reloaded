@@ -26,7 +26,11 @@ Cultura Digital — Universitat Oberta de Catalunya (UOC)
 
 ---
 
+## Introducción: mirar el software con las gafas de Manovich
 
+Lev Manovich plantea que el software no solo sirve para imitar o reproducir medios que ya existían, sino que se convierte en un espacio donde distintos lenguajes, herramientas y técnicas se mezclan y combinan sus propiedades. Ese cruce de procedimientos y lenguajes dentro del entorno digital se denomina hibridación.
+
+En este ensayo quiero observar cómo funciona esa mezcla en dos ejemplos actuales vinculados al ordenador y los videojuegos, un ámbito que conozco bien por jugar regularmente en PC. Por un lado, analizaré cómo *Fortnite* y *Unreal Editor for Fortnite* (UEFN) pasan de ser un juego concreto a un espacio híbrido de creación, mundo virtual y eventos. Por otro, veré cómo *GeoGuessr* convierte mapas y fotografías callejeras en una experiencia de juego y deducción.
 
 
 
