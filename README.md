@@ -33,7 +33,21 @@ Lev Manovich plantea que el software no solo sirve para imitar o reproducir medi
 En este ensayo quiero observar cómo funciona esa mezcla en dos ejemplos actuales vinculados al ordenador y los videojuegos, un ámbito que conozco bien por jugar regularmente en PC. Por un lado, analizaré cómo *Fortnite* y *Unreal Editor for Fortnite* (UEFN) pasan de ser un juego concreto a un espacio híbrido de creación, mundo virtual y eventos. Por otro, veré cómo *GeoGuessr* convierte mapas y fotografías callejeras en una experiencia de juego y deducción.
 
 
+## Caso 1: Unreal Editor for Fortnite (UEFN) y Fortnite como metamedio híbrido
 
+*Fortnite* nació originalmente como un videojuego de supervivencia y *battle royale* con un catálogo de modos y contenidos cerrado y controlado principalmente por Epic Games. Sin embargo, con la evolución de su modo creativo y, sobre todo, con la llegada de *Unreal Editor for Fortnite* (UEFN), la plataforma ha pasado de ser un único juego a funcionar como un entorno híbrido de creación, espacio social y escenario audiovisual. Desde el ordenador, esto se nota especialmente porque el usuario no solo entra a jugar partidas competitivas, sino que puede acceder a herramientas de desarrollo en tiempo real y a miles de islas creadas por la comunidad, lo que ofrece una libertad de creación muy amplia.
+
+![Interfaz de Unreal Editor for Fortnite en ordenador](./img/uefn-editor.png)  
+*Figura 2. Entorno de desarrollo de Unreal Editor for Fortnite (UEFN), donde se combinan herramientas profesionales de diseño 3D con el ecosistema del juego. Fuente: [Epic Games / Fortnite UEFN](https://www.fortnite.com/uefn).*
+
+Desde la perspectiva de la hibridación que propone Manovich, este caso destaca porque reúne en un mismo espacio digital lenguajes y procedimientos que antes operaban por separado. Dentro de *Fortnite* conviven mecánicas propias del videojuego de acción o carreras, arquitectura y modelado tridimensional, puesta en escena audiovisual o cinematográfica, conciertos y eventos en vivo, además de la interacción social y la comunicación por voz entre jugadores. No se trata simplemente de un cajón multimedia donde se unen vídeos, música y textos sin tocarse, sino de una integración en el software donde las escenas, las físicas, la iluminación y las reglas interactivas comparten un mismo motor gráfico y responden al usuario en tiempo real.
+
+Aplicando los principios del software y la idea de remezclabilidad profunda, *Fortnite* y UEFN muestran cómo los elementos y las lógicas se vuelven modulares y programables. Un mismo espacio virtual puede acoger un minijuego de puzles, una recreación arquitectónica, una experiencia narrativa o un evento musical interactivo, reutilizando activos, sistemas de iluminación y lenguajes de programación dentro del ecosistema. Al mismo tiempo, la frontera entre creador y jugador se vuelve más porosa: quien juega en PC puede explorar creaciones ajenas, modificarlas o construir sus propios mundos sin salir del mismo entorno.
+
+![Evento audiovisual y musical dentro de Fortnite](./img/fortnite-evento-hibrido.jpg)  
+*Figura 3. Integración de espectáculo musical, puesta en escena audiovisual e interacción multijugador en tiempo real dentro de Fortnite. Fuente: [Epic Games](https://www.fortnite.com/).*
+
+En mi experiencia jugando en ordenador, lo que más llama la atención de este cambio es la sensación de estar ante un "metamedio" o espacio abierto en constante transformación más que ante un título cerrado con un principio y un final fijos. En una misma sesión puedes pasar de un enfrentamiento multijugador clásico a probar un mapa experimental hecho por otros usuarios o a asistir a un evento visual a gran escala. Eso sí, esta hibridación también tiene sus límites: depende del rendimiento del equipo, de las normas y herramientas de la plataforma y de cómo se equilibran las propuestas comerciales con la creatividad real de la comunidad.
 
 
 
