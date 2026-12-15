@@ -50,8 +50,21 @@ Aplicando los principios del software y la idea de remezclabilidad profunda, *Fo
 En mi experiencia jugando en ordenador, lo que más llama la atención de este cambio es la sensación de estar ante un "metamedio" o espacio abierto en constante transformación más que ante un título cerrado con un principio y un final fijos. En una misma sesión puedes pasar de un enfrentamiento multijugador clásico a probar un mapa experimental hecho por otros usuarios o a asistir a un evento visual a gran escala. Eso sí, esta hibridación también tiene sus límites: depende del rendimiento del equipo, de las normas y herramientas de la plataforma y de cómo se equilibran las propuestas comerciales con la creatividad real de la comunidad.
 
 
+## Caso 2: GeoGuessr, cartografía fotográfica convertida en juego
 
+*GeoGuessr* parte de una dinámica distinta a la de *Fortnite*, pero igualmente reveladora desde la mirada de Manovich: en lugar de partir de un videojuego que absorbe otros lenguajes, toma una base de datos geográfica y fotográfica ya existente —como la fotografía panorámica callejera tipo *Street View* y los mapas digitales— y la convierte en un videojuego mediante capas de software e interfaz. Al jugar en el ordenador, apareces en una vista panorámica en 360° de un lugar del mundo y el reto consiste en deducir dónde estás observando señales, idiomas, arquitectura, carreteras o vegetación.
 
+![Vista panorámica en 360 grados junto a un mapa interactivo en una partida de GeoGuessr](./img/geoguessr-vista.png)  
+*Figura 4. Combinación de fotografía panorámica callejera y capa cartográfica interactiva durante una ronda en PC. Fuente: [Captura en pantalla / GeoGuessr](https://www.geoguessr.com/).*
+
+En este caso, la hibridación surge al cruzar cartografía digital, fotografía panorámica de entorno, diseño de interfaz web y mecánicas lúdicas de deducción, cronómetro y competición. Un servicio de mapas y vistas callejeras se concibe originalmente para orientarse, consultar rutas o explorar un sitio concreto. Sin embargo, el software de *GeoGuessr* altera esa función práctica y la reorienta hacia el juego: añade rondas, un mapa interactivo donde fijar un marcador, cálculo de distancia real, puntuaciones y modos multijugador o duelos. La imagen de la calle deja de ser solo un recurso informativo para convertirse en un tablero de observación y pistas.
+
+Desde la lógica del software y la remezclabilidad profunda que plantea Manovich, *GeoGuessr* muestra cómo la separación entre los datos y la interfaz permite levantar nuevas experiencias culturales sobre materiales ya existentes. El programa no necesita rodar ni modelar el mundo desde cero: se apoya en fotografías panorámicas y datos geográficos, les superpone reglas de juego, modos temáticos y sistemas de puntuación, y hace que esa mezcla funcione de forma interactiva en el navegador.
+
+![Mapa con marcadores de ubicación y puntuación tras una ronda de juego](./img/geoguessr-resultado.png)  
+*Figura 5. Resolución de ronda en el mapa con marcadores, distancia y sistema de puntuación. Fuente: [Captura en pantalla / GeoGuessr](https://www.geoguessr.com/).*
+
+Jugando en PC, lo más interesante es cómo cambia la forma de mirar cualquier calle o paisaje cuando entra en juego la regla del juego: detalles mínimos —una señal, un tipo de poste, el asfalto o el idioma de un cartel— pasan a ser decisivos. A la vez, se perciben con claridad los límites de esta hibridación: la experiencia depende de la cobertura y actualización de las imágenes panorámicas, de las condiciones técnicas y de licencia de los servicios de mapas subyacentes y de las reglas de acceso de la propia plataforma.
 
 
 
