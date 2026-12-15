@@ -84,7 +84,31 @@ Jugando en ordenador, ambos ejemplos me hacen ver que el software amplía muchí
 En definitiva, mirar estos dos casos con las gafas de Manovich me ayuda a entender que lo decisivo no es solo cuántos medios se juntan en una pantalla, sino cómo el software reorganiza sus funciones y abre nuevas formas de jugar, crear y mirar el mundo digital.
 
 
+## Referencias, recursos gráficos y uso de IA
 
+* **Referencia teórica principal:** Manovich, L. (2013). *Software Takes Command*. Bloomsbury Academic (edición en castellano: *El software toma el mando*, Paidós).
+* **Casos analizados:**
+  * *Fortnite* y *Unreal Editor for Fortnite (UEFN)* — Epic Games.
+  * *GeoGuessr* — plataforma de juego geográfico basada en mapas y fotografía panorámica de entorno.
+
+### Recursos gráficos y uso de IA
+
+* `img/portada-hibridacion.png`: ilustración generada mediante inteligencia artificial como cabecera visual del ensayo.
+* `img/uefn-editor.png`: captura de referencia del entorno de edición de *Unreal Editor for Fortnite* (UEFN).
+* `img/fortnite-evento-hibrido.jpg`: imagen de referencia de evento/escenario híbrido dentro de *Fortnite*.
+* `img/geoguessr-vista.png`: imagen de referencia de vista panorámica callejera y mapa interactivo en *GeoGuessr*.
+* `img/geoguessr-resultado.png`: imagen de referencia de resolución de ronda, marcadores y puntuación en *GeoGuessr*.
+
+En la elaboración de este repositorio se ha utilizado inteligencia artificial como apoyo para estructurar ideas, revisar la redacción y generar recursos visuales puntuales; el enfoque analítico, la adaptación a mi experiencia como jugador en PC y la revisión final del texto corresponden a la autoría propia.
+
+---
+
+## Licencia y uso del contenido
+
+Este trabajo se publica bajo una licencia **Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**. Puedes copiar, distribuir, adaptar y remezclar el contenido original de este ensayo siempre que reconozcas la autoría y difundas las obras derivadas bajo la misma licencia.
+
+* **Derechos de terceros:** Las marcas, nombres comerciales, capturas o referencias visuales vinculadas a *Fortnite*, *Unreal Editor for Fortnite (UEFN)*, *GeoGuessr* y servicios cartográficos/fotográficos pertenecen a sus respectivos titulares y se citan con fines exclusivamente académicos y de análisis cultural.
+* **Transparencia sobre IA:** Los elementos generados o asistidos por inteligencia artificial se identifican de forma transparente y se integran dentro de los términos de uso del repositorio.
 
 
 
