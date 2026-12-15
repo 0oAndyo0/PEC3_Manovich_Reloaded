@@ -67,7 +67,21 @@ Desde la lógica del software y la remezclabilidad profunda que plantea Manovich
 Jugando en PC, lo más interesante es cómo cambia la forma de mirar cualquier calle o paisaje cuando entra en juego la regla del juego: detalles mínimos —una señal, un tipo de poste, el asfalto o el idioma de un cartel— pasan a ser decisivos. A la vez, se perciben con claridad los límites de esta hibridación: la experiencia depende de la cobertura y actualización de las imágenes panorámicas, de las condiciones técnicas y de licencia de los servicios de mapas subyacentes y de las reglas de acceso de la propia plataforma.
 
 
+## Reflexión final y comparativa
 
+Al poner juntos *Fortnite* (con *UEFN*) y *GeoGuessr* bajo la mirada de Manovich, se ve con claridad que la hibridación en el software no sigue un único camino. En el primer caso, partimos de un videojuego que se expande hasta convertirse en un metamedio donde conviven creación 3D, diseño de niveles, eventos en vivo y socialización dentro del mismo motor. En el segundo, partimos de materiales cartográficos y fotografías panorámicas ya existentes que el software envuelve en reglas de juego, cronómetro, mapa interactivo y puntuación para crear una dinámica de deducción y competición.
+
+| Aspecto | Fortnite y UEFN | GeoGuessr |
+| --- | --- | --- |
+| Punto de partida | Videojuego que se abre a la creación, eventos y multiverso lúdico | Mapas y fotografía callejera 360° reconvertidos en juego |
+| Lenguajes y elementos que se cruzan | Mecánicas de juego, modelado/entorno 3D, puesta en escena audiovisual y socialización | Cartografía digital, fotografía panorámica, interfaz web y reglas lúdicas |
+| Papel del software | Motor y entorno compartido donde se integran herramientas y experiencias | Capa interactiva que superpone retos, puntuación y mapas sobre datos geográficos |
+| Experiencia en PC | Pasar de jugar a explorar creaciones o eventos sin cambiar de entorno | Mirar calles y paisajes buscando pistas mínimas bajo presión de tiempo o duelo |
+| Límites y dependencias | Rendimiento del equipo, normas/herramientas de la plataforma y oferta comercial | Cobertura y actualización de las vistas 360° y condiciones de los servicios de mapas |
+
+Jugando en ordenador, ambos ejemplos me hacen ver que el software amplía muchísimo lo que podemos hacer y combinar, pero nunca opera en el vacío. Siempre existen condicionantes técnicos, reglas de plataforma o dependencias de datos y servicios externos que marcan hasta dónde llega esa mezcla.
+
+En definitiva, mirar estos dos casos con las gafas de Manovich me ayuda a entender que lo decisivo no es solo cuántos medios se juntan en una pantalla, sino cómo el software reorganiza sus funciones y abre nuevas formas de jugar, crear y mirar el mundo digital.
 
 
 
