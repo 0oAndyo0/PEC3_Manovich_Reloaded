@@ -32,7 +32,7 @@ Lev Manovich plantea que el software no solo sirve para imitar o reproducir medi
 
 En este ensayo quiero observar cómo funciona esa mezcla en dos ejemplos actuales vinculados al ordenador y los videojuegos, un ámbito que conozco bien por jugar regularmente en PC. Por un lado, analizaré cómo *Fortnite* y *Unreal Editor for Fortnite* (UEFN) pasan de ser un juego concreto a un espacio híbrido de creación, mundo virtual y eventos. Por otro, veré cómo *GeoGuessr* convierte mapas y fotografías callejeras en una experiencia de juego y deducción.
 
-[↑ Subir arriba](#arriba)
+[↑ Volver al índice](#índice)
 
 ## Caso 1: Unreal Editor for Fortnite (UEFN) y Fortnite como metamedio híbrido
 
@@ -50,7 +50,7 @@ Aplicando los principios del software y la idea de remezclabilidad profunda, *Fo
 
 En mi experiencia jugando en ordenador, lo que más llama la atención de este cambio es la sensación de estar ante un "metamedio" o espacio abierto en constante transformación más que ante un título cerrado con un principio y un final fijos. En una misma sesión puedes pasar de un enfrentamiento multijugador clásico a probar un mapa experimental hecho por otros usuarios o a asistir a un evento visual a gran escala. Eso sí, esta hibridación también tiene sus límites: depende del rendimiento del equipo, de las normas y herramientas de la plataforma y de cómo se equilibran las propuestas comerciales con la creatividad real de la comunidad.
 
-[↑ Subir arriba](#indice)
+[↑ Volver al índice](#índice)
 
 ## Caso 2: GeoGuessr, cartografía fotográfica convertida en juego
 
@@ -68,7 +68,7 @@ Desde la lógica del software y la remezclabilidad profunda que plantea Manovich
 
 Jugando en PC, lo más interesante es cómo cambia la forma de mirar cualquier calle o paisaje cuando entra en juego la regla del juego: detalles mínimos —una señal, un tipo de poste, el asfalto o el idioma de un cartel— pasan a ser decisivos. A la vez, se perciben con claridad los límites de esta hibridación: la experiencia depende de la cobertura y actualización de las imágenes panorámicas, de las condiciones técnicas y de licencia de los servicios de mapas subyacentes y de las reglas de acceso de la propia plataforma.
 
-[↑ Subir arriba](#arriba)
+[↑ Volver al índice](#índice)
 
 ## Reflexión final y comparativa
 
@@ -86,7 +86,7 @@ Jugando en ordenador, ambos ejemplos me hacen ver que el software amplía muchí
 
 En definitiva, mirar estos dos casos con las gafas de Manovich me ayuda a entender que lo decisivo no es solo cuántos medios se juntan en una pantalla, sino cómo el software reorganiza sus funciones y abre nuevas formas de jugar, crear y mirar el mundo digital.
 
-[↑ Subir arriba](#arriba)
+[↑ Volver al índice](#índice)
 
 ## Referencias, recursos gráficos y uso de IA
 
@@ -105,7 +105,7 @@ En definitiva, mirar estos dos casos con las gafas de Manovich me ayuda a entend
 
 En la elaboración de este repositorio se ha utilizado inteligencia artificial como apoyo para estructurar ideas, revisar la redacción y generar recursos visuales puntuales; el enfoque analítico, la adaptación a mi experiencia como jugador en PC y la revisión final del texto corresponden a la autoría propia.
 
-[↑ Subir arriba](#arriba)
+[↑ Volver al índice](#índice)
 
 ---
 
