@@ -54,7 +54,7 @@ En mi experiencia jugando en ordenador, lo que más llama la atención de este c
 
 ## Caso 2: GeoGuessr, cartografía fotográfica convertida en juego
 
-*GeoGuessr* parte de una dinámica distinta a la de *Fortnite*, pero igualmente reveladora desde la mirada de Manovich: en lugar de partir de un videojuego que absorbe otros lenguajes, toma una base de datos geográfica y fotográfica ya existente —como la fotografía panorámica callejera tipo *Street View* y los mapas digitales— y la convierte en un videojuego mediante capas de software e interfaz. Al jugar en el ordenador, apareces en una vista panorámica en 360° de un lugar del mundo y el reto consiste en deducir dónde estás observando señales, idiomas, arquitectura, carreteras o vegetación.
+*GeoGuessr* parte de una dinámica distinta a la de *Fortnite*, pero igualmente reveladora desde la mirada de Manovich: en lugar de partir de un videojuego que absorbe otros lenguajes, toma una base de datos geográfica y fotográfica ya existente (Como la fotografía panorámica callejera tipo *Street View* y los mapas digitales) y la convierte en un videojuego mediante capas de software e interfaz. Al jugar en el ordenador, apareces en una vista panorámica en 360° de un lugar del mundo y el reto consiste en deducir dónde estás observando señales, idiomas, arquitectura, carreteras o vegetación.
 
 ![Vista panorámica en 360 grados junto a un mapa interactivo en una partida de GeoGuessr](./img/geoguessr-vista.png)  
 *Figura 4. Combinación de fotografía panorámica callejera y capa cartográfica interactiva durante una ronda en PC. Fuente: [Captura de pantalla / GeoGuessr]
@@ -66,7 +66,7 @@ Desde la lógica del software y la remezclabilidad profunda que plantea Manovich
 ![Mapa con marcadores de ubicación y puntuación tras una ronda de juego](./img/geoguessr-resultado.png)  
 *Figura 5. Resolución de ronda en el mapa con marcadores, distancia y sistema de puntuación. Fuente: [Captura de pantalla / GeoGuessr]
 
-Jugando en PC, lo más interesante es cómo cambia la forma de mirar cualquier calle o paisaje cuando entra en juego la regla del juego: detalles mínimos —una señal, un tipo de poste, el asfalto o el idioma de un cartel— pasan a ser decisivos. A la vez, se perciben con claridad los límites de esta hibridación: la experiencia depende de la cobertura y actualización de las imágenes panorámicas, de las condiciones técnicas y de licencia de los servicios de mapas subyacentes y de las reglas de acceso de la propia plataforma.
+Jugando en PC, lo más interesante es cómo cambia la forma de mirar cualquier calle o paisaje cuando entra en juego la regla del juego: detalles mínimos (Una señal, un tipo de poste, el asfalto o el idioma de un cartel) pasan a ser decisivos. A la vez, se perciben con claridad los límites de esta hibridación: la experiencia depende de la cobertura y actualización de las imágenes panorámicas, de las condiciones técnicas y de licencia de los servicios de mapas subyacentes y de las reglas de acceso de la propia plataforma.
 
 [↑ Volver al índice](#índice)
 
