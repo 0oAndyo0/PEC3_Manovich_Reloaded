@@ -50,7 +50,7 @@ Aplicando los principios del software y la idea de remezclabilidad profunda, *Fo
 
 En mi experiencia jugando en ordenador, lo que más llama la atención de este cambio es la sensación de estar ante un "metamedio" o espacio abierto en constante transformación más que ante un título cerrado con un principio y un final fijos. En una misma sesión puedes pasar de un enfrentamiento multijugador clásico a probar un mapa experimental hecho por otros usuarios o a asistir a un evento visual a gran escala. Eso sí, esta hibridación también tiene sus límites: depende del rendimiento del equipo, de las normas y herramientas de la plataforma y de cómo se equilibran las propuestas comerciales con la creatividad real de la comunidad.
 
-[↑ Subir arriba](#arriba)
+[↑ Subir arriba](#indice)
 
 ## Caso 2: GeoGuessr, cartografía fotográfica convertida en juego
 
